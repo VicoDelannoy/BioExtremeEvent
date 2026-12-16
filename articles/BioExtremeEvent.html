@@ -31,7 +31,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">BioExtremeEvent</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.1.0</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.0.0</span>
       </span>
     </div>
 
@@ -51,13 +51,13 @@
   </a>
   <ul class="dropdown-menu" role="menu">
 <li>
-      <a href="../articles/a_load_corpernicus.html">0.1 Dowload data from Copernicus</a>
+      <a href="../articles/a_load_corpernicus.html">0.2 Download data from Copernicus</a>
     </li>
     <li>
-      <a href="../articles/b_convert_celsius.html">0.2 Convert temperature data to Celsius</a>
+      <a href="../articles/b_convert_celsius.html">0.3 Convert temperature data to Celsius</a>
     </li>
     <li>
-      <a href="../articles/BioExtremeEvent_general_workflow.html">0.0 BioExtremeEvent: General Workflow</a>
+      <a href="../articles/BioExtremeEvent_general_workflow.html">0.1 BioExtremeEvent: General Workflow</a>
     </li>
     <li>
       <a href="../articles/c_calc_baseline.html">1. Compute a baseline value</a>
@@ -154,6 +154,76 @@ Framework of the BioExtremeEvent package
 <span></span>
 <span><span class="co">## Install &lt; BioExtremeEvent &gt; from GitHub ----</span></span>
 <span><span class="fu">remotes</span><span class="fu">::</span><span class="fu"><a href="https://remotes.r-lib.org/reference/install_github.html" class="external-link">install_github</a></span><span class="op">(</span><span class="st">"VicoDelannoy/BioExtremeEvent"</span><span class="op">)</span></span></code></pre></div>
+<p><br></p>
+</div>
+<div class="section level2">
+<h2 id="each-steps-tutorial">Each steps tutorial<a class="anchor" aria-label="anchor" href="#each-steps-tutorial"></a>
+</h2>
+<p><br></p>
+<div class="section level3">
+<h3 id="preparatory-steps-optional">Preparatory steps (optional)<a class="anchor" aria-label="anchor" href="#preparatory-steps-optional"></a>
+</h3>
+<ul>
+<li>0.1 <a href="https://vicodelannoy.github.io/BioExtremeEvent/articles/a_load_corpernicus.html" class="external-link">Download
+data from Copernicus Marine Services</a>.</li>
+<li>0.2 <a href="https://vicodelannoy.github.io/BioExtremeEvent/articles/b_convert_celsius.html" class="external-link">Convert
+temperature data to celsius</a>.</li>
+</ul>
+<p><br></p>
+</div>
+<div class="section level3">
+<h3 id="main-pipeline">Main pipeline<a class="anchor" aria-label="anchor" href="#main-pipeline"></a>
+</h3>
+<p>Steps must be runned in the following order:</p>
+<ul>
+<li><ol style="list-style-type: decimal">
+<li>
+<a href="https://vicodelannoy.github.io/BioExtremeEvent/articles/c_calc_baseline.html" class="external-link">Compute
+a baseline</a>. <em>NB</em> if you want to used a fixed thershold as the
+limit between ‘normal’ and ‘extreme’ value, you can skip this step and
+go to the step 2.</li>
+</ol></li>
+<li><ol start="2" style="list-style-type: decimal">
+<li>
+<a href="https://vicodelannoy.github.io/BioExtremeEvent/articles/d_id_extreme_day.html" class="external-link">Identify
+extreme VALUE in the time serie</a>. This is a mendatory step.</li>
+</ol></li>
+<li><ol start="3" style="list-style-type: decimal">
+<li>
+<a href="https://vicodelannoy.github.io/BioExtremeEvent/articles/e_id_extreme_event.html" class="external-link">Identify
+extreme EVENT in the time serie</a>. This is to apply a minimum duration
+criteria. It is a mendatory step, if you want to keep all single days,
+used n=1.</li>
+</ol></li>
+<li><ol start="3" style="list-style-type: decimal">
+<li>bis <a href="https://vicodelannoy.github.io/BioExtremeEvent/articles/f_calc_corrections.html" class="external-link">Check
+how an extreme event definition impacts the number of day of extreme
+event detected.</a>. This is an otpionnal step usefull in the
+exploratory phase of a project.</li>
+</ol></li>
+<li><ol start="4" style="list-style-type: decimal">
+<li>
+<a href="https://vicodelannoy.github.io/BioExtremeEvent/articles/g_calc_metrics_point.html" class="external-link">Decribe
+extreme events through time</a>.</li>
+</ol></li>
+<li><ol start="5" style="list-style-type: decimal">
+<li>
+<a href="https://vicodelannoy.github.io/BioExtremeEvent/articles/h_calc_metrics_morpho.html" class="external-link">Decribe
+the spatial features of exterme events</a>.</li>
+</ol></li>
+<li><ol start="6" style="list-style-type: decimal">
+<li>
+<a href="https://vicodelannoy.github.io/BioExtremeEvent/articles/j_calc_metrics_escape.html" class="external-link">Decribe
+how to escape from extreme events</a>.</li>
+</ol></li>
+<li><ol start="7" style="list-style-type: decimal">
+<li>
+<a href="https://vicodelannoy.github.io/BioExtremeEvent/articles/k_data_merge.html" class="external-link">Merge
+different output in one dataset</a>. This is relevant if you have run at
+least two of the steps 4,5 and 6.</li>
+</ol></li>
+</ul>
+</div>
 </div>
   </div>
 

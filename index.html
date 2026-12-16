@@ -32,7 +32,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="index.html">BioExtremeEvent</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.1.0</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.0.0</span>
       </span>
     </div>
 
@@ -52,13 +52,13 @@
   </a>
   <ul class="dropdown-menu" role="menu">
 <li>
-      <a href="articles/a_load_corpernicus.html">0.1 Dowload data from Copernicus</a>
+      <a href="articles/a_load_corpernicus.html">0.2 Download data from Copernicus</a>
     </li>
     <li>
-      <a href="articles/b_convert_celsius.html">0.2 Convert temperature data to Celsius</a>
+      <a href="articles/b_convert_celsius.html">0.3 Convert temperature data to Celsius</a>
     </li>
     <li>
-      <a href="articles/BioExtremeEvent_general_workflow.html">0.0 BioExtremeEvent: General Workflow</a>
+      <a href="articles/BioExtremeEvent_general_workflow.html">0.1 BioExtremeEvent: General Workflow</a>
     </li>
     <li>
       <a href="articles/c_calc_baseline.html">1. Compute a baseline value</a>
@@ -118,12 +118,12 @@
 <h2 id="overview">Overview<a class="anchor" aria-label="anchor" href="#overview"></a>
 </h2>
 <p>The R package <code>BioExtremeEvent</code> identifies and characterises an extreme event in<br>
-time and space for a given GPS point (e.g. a sampling site) or for every pixel in an area.</p>
+time and space for a given GPS point (e.g. a sampling site) or for every pixel in a given area.</p>
 </div>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
 </h2>
-<p>You can install the development version from <a href="https://github.com/" class="external-link">GitHub</a> with:</p>
+<p>You can install the development version from <a href="https://github.com/VicoDelannoy/BioExtremeEvent" class="external-link">GitHub</a> with:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Install &lt; remotes &gt; package (if not already installed) ----</span></span>
 <span><span class="kw">if</span> <span class="op">(</span><span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/ns-load.html" class="external-link">requireNamespace</a></span><span class="op">(</span><span class="st">"remotes"</span>, quietly <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span><span class="op">)</span> <span class="op">{</span></span>
@@ -139,14 +139,14 @@ time and space for a given GPS point (e.g. a sampling site) or for every pixel 
 <div class="section level2">
 <h2 id="get-started">Get started<a class="anchor" aria-label="anchor" href="#get-started"></a>
 </h2>
-<p>For an overview of the main features of <code>BioExtremeEvent</code>, please read the <a href="https://VicoDelannoy.github.io/BioExtremeEvent/articles/BioExtremeEvent.html" class="external-link">Get started</a> vignette.</p>
+<p>For an overview of the main features of <code>BioExtremeEvent</code>, please read the <a href="https://VicoMarbec.github.io/BioExtremeEvent/articles/BioExtremeEvent.html" class="external-link">Get started</a> vignette.</p>
 </div>
 <div class="section level2">
 <h2 id="long-form-documentations">Long-form documentations<a class="anchor" aria-label="anchor" href="#long-form-documentations"></a>
 </h2>
-<p><code>BioExtremeEvent</code> provides 10 vignettes to learn more about the package:</p>
+<p><code>BioExtremeEvent</code> provides 11 vignettes to learn more about the package:</p>
 <ul>
-<li>the <a href="https://VicoDelannoy.github.io/BioExtremeEvent/articles/BioExtremeEvent.html" class="external-link">Get started</a> vignette describes the core features of the package</li>
+<li>the <a href="https://VicoMarbec.github.io/BioExtremeEvent/articles/BioExtremeEvent.html" class="external-link">Get started</a> vignette describes the core features of the package</li>
 </ul>
 </div>
 <div class="section level2">
@@ -154,23 +154,24 @@ time and space for a given GPS point (e.g. a sampling site) or for every pixel 
 </h2>
 <p>Please cite <code>BioExtremeEvent</code> as:</p>
 <blockquote>
-<p>Delannoy Victoria, Cabrol Nicolas, Fièvre Céleste, Casajus Nicolas, Villéger Sébastien<em>, Loiseau Nicolas</em> (r format(Sys.Date(), “%Y”)) ioExtremeEvent: An R package to characterise extreme event. R package version 0.0.900. <a href="https://github.com/VicoDelannoy/BioExtremeEvent/" class="external-link uri">https://github.com/VicoDelannoy/BioExtremeEvent/</a></p>
+<p>Delannoy Victoria, Cabrol Nicolas, Casajus Nicolas, Fièvre Céleste, Loiseau Nicolas &amp; Villéger Sébastien, (2026) BioExtremeEvent: An R package to <strong>characterise extreme event</strong>. R package version 0.2.0. <a href="https://github.com/VicoMarbec/BioExtremeEvent/" class="external-link uri">https://github.com/VicoMarbec/BioExtremeEvent/</a></p>
 </blockquote>
 </div>
 <div class="section level2">
 <h2 id="contributing">Contributing<a class="anchor" aria-label="anchor" href="#contributing"></a>
 </h2>
-<p>All types of contributions are encouraged and valued. For more information, check out our <a href="https://github.com/VicoDelannoy/BioExtremeEvent/blob/main/CONTRIBUTING.md" class="external-link">Contributor Guidelines</a>.</p>
+<p>All types of contributions are encouraged and valued. For more information, check out our <a href="https://github.com/VicoMarbec/BioExtremeEvent/blob/main/CONTRIBUTING.md" class="external-link">Contributor Guidelines</a>.</p>
 <p>Please note that the <code>BioExtremeEvent</code> project is released with a <a href="https://contributor-covenant.org/version/2/1/CODE_OF_CONDUCT.html" class="external-link">Contributor Code of Conduct</a>. By contributing to this project, you agree to abide by its terms.</p>
 </div>
 <div class="section level2">
 <h2 id="acknowledgments">Acknowledgments<a class="anchor" aria-label="anchor" href="#acknowledgments"></a>
 </h2>
+<p>We thank all the persons that contributed to improve this package through their feedback.</p>
 </div>
 <div class="section level2">
 <h2 id="references">References<a class="anchor" aria-label="anchor" href="#references"></a>
 </h2>
-<p>The dataset used in the example comes from : Embury, O., Merchant, C.J., Good, S.A., Rayner, N.A., Høyer, J.L., Atkinson, C., Block, T., Alerskans, E., Pearson, K.J., Worsfold, M., McCarroll, N., Donlon, C., (2024). Satellite-based time-series of sea-surface temperature since 1980 for climate applications. Sci Data 11, 326. doi: <a href="https://doi.org/10.1038/s41597-024-03147-w" class="external-link uri">https://doi.org/10.1038/s41597-024-03147-w</a></p>
+<p>The dataset used in the exemple comes from : Embury, O., Merchant, C.J., Good, S.A., Rayner, N.A., Høyer, J.L., Atkinson, C., Block, T., Alerskans, E., Pearson, K.J., Worsfold, M., McCarroll, N., Donlon, C., (2024). Satellite-based time-series of sea-surface temperature since 1980 for climate applications. Sci Data 11, 326. doi: <a href="https://doi.org/10.1038/s41597-024-03147-w" class="external-link uri">https://doi.org/10.1038/s41597-024-03147-w</a></p>
 </div>
 
   </div>

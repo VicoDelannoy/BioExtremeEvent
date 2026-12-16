@@ -31,7 +31,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">BioExtremeEvent</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.1.0</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.0.0</span>
       </span>
     </div>
 
@@ -51,13 +51,13 @@
   </a>
   <ul class="dropdown-menu" role="menu">
 <li>
-      <a href="../articles/a_load_corpernicus.html">0.1 Dowload data from Copernicus</a>
+      <a href="../articles/a_load_corpernicus.html">0.2 Download data from Copernicus</a>
     </li>
     <li>
-      <a href="../articles/b_convert_celsius.html">0.2 Convert temperature data to Celsius</a>
+      <a href="../articles/b_convert_celsius.html">0.3 Convert temperature data to Celsius</a>
     </li>
     <li>
-      <a href="../articles/BioExtremeEvent_general_workflow.html">0.0 BioExtremeEvent: General Workflow</a>
+      <a href="../articles/BioExtremeEvent_general_workflow.html">0.1 BioExtremeEvent: General Workflow</a>
     </li>
     <li>
       <a href="../articles/c_calc_baseline.html">1. Compute a baseline value</a>
@@ -126,15 +126,15 @@ derived from the distribution of a historical time series. In this
 frequentist approach, the threshold is defined as a given percentile of
 the observed values. For example, if a 90^th percentile thershold is
 used, a daily value will be considered as ‘extreme’ if it is higher than
-90 % of the values observed for the same day of the years across all the
-years that are used as reference. This second approach is commonly used
-when there are no <em>a priori</em> hypotheses about what values
-constitues an extreme value for the studdied ecosystem, and when the
-hypothesis is that anything more intense than what the ecosystem is
-accoustomed to may induce unusual modifications. Alternatively, the mean
-value observed in the time series can be used to compute a daily
-baseline value. To proceed accroding to this method, the pipeline
-involves three steps :<br>
+the 90^th percentile of the values observed for the same day of the
+years across all the years that are used as reference. This second
+approach is commonly used when there are no <em>a priori</em> hypotheses
+about what values constitues an extreme value for the studdied
+ecosystem, and when the hypothesis is that anything more intense than
+what the ecosystem is accoustomed to may induce unusual modifications.
+Alternatively, the mean value observed in the time series can be used to
+compute a daily baseline value. To proceed accroding to this method, the
+pipeline involves three steps :<br>
 - First, the baseline value is computed using the
 <em>BEE.calc.baseline()</em> function.<br>
 - Then, each day of the studied time period is compared to the baseline
