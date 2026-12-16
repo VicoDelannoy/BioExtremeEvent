@@ -3,7 +3,7 @@
 
 *BioExtremeEvent*
 
-<img src="BioExtremeEvent.png" align="right" width="120" alt="BioExtremeEvent">
+<img src="./BioExtremeEvent.png" align="right" width="120" alt="BioExtremeEvent">
 
 <!-- badges: start -->
 
@@ -69,6 +69,37 @@ vignette.
   started](https://VicoMarbec.github.io/BioExtremeEvent/articles/BioExtremeEvent.html)
   vignette describes the core features of the package
 
+- 0.1 [Download data from Copernicus Marine
+  Services](https://vicodelannoy.github.io/BioExtremeEvent/articles/a_load_corpernicus.html).
+
+- 0.2 [Convert temperature data to
+  celsius](https://vicodelannoy.github.io/BioExtremeEvent/articles/b_convert_celsius.html).
+
+- 1.  [Compute a
+      baseline](https://vicodelannoy.github.io/BioExtremeEvent/articles/c_calc_baseline.html).
+
+- 2.  [Identify extreme VALUE in the time
+      serie](https://vicodelannoy.github.io/BioExtremeEvent/articles/d_id_extreme_day.html).
+
+- 3.  [Identify extreme EVENT in the time
+      serie](https://vicodelannoy.github.io/BioExtremeEvent/articles/e_id_extreme_event.html).
+
+- 3.  bis [Check how an extreme event definition impacts the number of
+      day of extreme event
+      detected.](https://vicodelannoy.github.io/BioExtremeEvent/articles/f_calc_corrections.html).
+
+- 4.  [Decribe extreme events through
+      time](https://vicodelannoy.github.io/BioExtremeEvent/articles/g_calc_metrics_point.html).
+
+- 5.  [Decribe the spatial features of exterme
+      events](https://vicodelannoy.github.io/BioExtremeEvent/articles/h_calc_metrics_morpho.html).
+
+- 6.  [Decribe how to escape from extreme
+      events](https://vicodelannoy.github.io/BioExtremeEvent/articles/j_calc_metrics_escape.html).
+
+- 7.  [Merge different output in one
+      dataset](https://vicodelannoy.github.io/BioExtremeEvent/articles/k_data_merge.html).
+
 ## Citation
 
 Please cite `BioExtremeEvent` as:
@@ -91,8 +122,8 @@ By contributing to this project, you agree to abide by its terms.
 
 ## Acknowledgments
 
-We thank all the persons that contributed to improve this package
-through their feedback.
+We thank everyone who has helped to improve this package through their
+user feedback.
 
 ## References
 
