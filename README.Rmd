@@ -13,7 +13,7 @@ knitr::opts_chunk$set(collapse  = TRUE,
 
 *BioExtremeEvent* 
 
-<img src="./BioExtremeEvent.png"
+<img src="man/figures/BioExtremeEvent.png"
      align="right"
      width="120"
      alt="BioExtremeEvent">

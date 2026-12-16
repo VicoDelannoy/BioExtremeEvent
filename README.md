@@ -3,7 +3,7 @@
 
 *BioExtremeEvent*
 
-<img src="./BioExtremeEvent.png"
+<img src="man/figures/BioExtremeEvent.png"
      align="right"
      width="120"
      alt="BioExtremeEvent">
