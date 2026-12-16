@@ -2,7 +2,8 @@
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
 *BioExtremeEvent*
-<img src="BioExtremeEvent.png" align="right" style="float:right; height:120px;"/>
+
+<img src="BioExtremeEvent.png" align="right" width="120" alt="BioExtremeEvent">
 
 <!-- badges: start -->
 

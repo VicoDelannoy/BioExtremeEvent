@@ -12,7 +12,8 @@ knitr::opts_chunk$set(collapse  = TRUE,
 ```
 
 *BioExtremeEvent* 
-<img src="BioExtremeEvent.png" align="right" style="float:right; height:120px;"/>
+
+<img src="BioExtremeEvent.png" align="right" width="120" alt="BioExtremeEvent">
 
 <!-- badges: start -->
 [![Website](https://github.com/VicoDelannoy/BioExtremeEvent/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/VicoDelannoy/BioExtremeEvent/actions/workflows/pkgdown.yaml)
