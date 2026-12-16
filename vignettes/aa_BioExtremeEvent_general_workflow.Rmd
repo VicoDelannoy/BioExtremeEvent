@@ -1,5 +1,5 @@
 ---
-title: "0.1 BioExtremeEvent: General Workflow"
+title: "BioExtremeEvent: General Workflow"
 author: "Victoria Delannoy, Nicolas Cabrol, Nicolas Casajus, Célèste Fièvre, Sébastien Villéger, Nicolas Loiseau"
 date: "`r Sys.Date()`"
 output: rmarkdown::html_vignette
@@ -35,11 +35,11 @@ following criteria :
  that can be decribe as a quantitative and non categorial value through time.
  If you wish to study sevral parameters, you can run analysis independtly and 
  merge datasets after steps 4,5,6 or 7 depending on the metrics you are 
- intrested in. 
- - There must be no missing date/layer within the time period.  
- - The spatraster may contain only on pixel if you are only intresed in extreme
- event through time and/or don't have data through space. 
- - If you don't have a time serie long enough to compute a baseline based on
+ intrested in.  
+  - There must be no missing date/layer within the time period.  
+  - The spatraster may contain only on pixel if you are only intresed in extreme
+ event through time and/or don't have data through space.  
+  - If you don't have a time serie long enough to compute a baseline based on
  historical data, you can i) use an absolute thershold (a fixed value that
  define the limit between a normal value and an extreme value) ii) or you can
  create a spatraster of 366 layers containning each day, the required threshold,

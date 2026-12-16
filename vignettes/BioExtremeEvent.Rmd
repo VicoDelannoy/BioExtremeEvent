@@ -63,7 +63,7 @@ remotes::install_github("VicoDelannoy/BioExtremeEvent")
 ## Main pipeline
 Steps must be runned in the following order:
 
-- 1. [Compute a baseline](https://vicodelannoy.github.io/BioExtremeEvent/articles/c_calc_baseline.html). *NB* if you want to used a fixed thershold as the limit
+- 1. [Compute a baseline](https://vicodelannoy.github.io/BioExtremeEvent/articles/c_calc_baseline.html). *NB:* if you want to used a fixed thershold as the limit
 between 'normal' and 'extreme' value, you can skip this step and go to the step 2.
 
 - 2. [Identify extreme VALUE in the time serie](https://vicodelannoy.github.io/BioExtremeEvent/articles/d_id_extreme_day.html). This is a mendatory step.
