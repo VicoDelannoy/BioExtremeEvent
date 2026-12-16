@@ -3,7 +3,7 @@
 
 **BioExtremeEvent**
 
-<img src="./BioExtremeEvent.png"
+<img src="https://raw.githubusercontent.com/VicoDelannoy/BioExtremeEvent/blob/main/BioExtremeEvent.png"
      align="right"
      width="120"
      alt="BioExtremeEvent">
