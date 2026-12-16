@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-BioExtremeEvent
+*BioExtremeEvent*
 <img src="BioExtremeEvent.png" align="right" style="float:right; height:120px;"/>
 
 <!-- badges: start -->
@@ -74,7 +74,7 @@ Please cite `BioExtremeEvent` as:
 
 > Delannoy Victoria, Cabrol Nicolas, Casajus Nicolas, Fièvre Céleste,
 > Loiseau Nicolas & Villéger Sébastien, (2026) BioExtremeEvent: An R
-> package to **characterise extreme event**. R package version 0.2.0.
+> package to **characterise extreme event**. R package version 1.0.0
 > <https://github.com/VicoMarbec/BioExtremeEvent/>
 
 ## Contributing
