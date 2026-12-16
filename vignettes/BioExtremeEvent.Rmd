@@ -30,7 +30,7 @@ flowchart below, step by step.
 
 **FRAMEWORK:**
 
-```{r, echo = FALSE, fig.width = 60, fig.height = 45, fig.cap = "Framework of the BioExtremeEvent package", fig.align = 'center'}
+```{r, echo = FALSE, fig.width = 60, fig.height = 70, fig.cap = "Framework of the BioExtremeEvent package", fig.align = 'center'}
 knitr::include_graphics("pipeline_BEE.png")
 ```
 
@@ -46,3 +46,37 @@ if (!requireNamespace("remotes", quietly = TRUE)) {
 ## Install < BioExtremeEvent > from GitHub ----
 remotes::install_github("VicoDelannoy/BioExtremeEvent")
 ```
+
+<br />
+
+# Each steps tutorial
+
+<br />
+
+## Preparatory steps (optional)
+
+- 0.1 [Download data from Copernicus Marine Services](https://vicodelannoy.github.io/BioExtremeEvent/articles/a_load_corpernicus.html).
+- 0.2 [Convert temperature data to celsius](https://vicodelannoy.github.io/BioExtremeEvent/articles/b_convert_celsius.html).
+
+<br />
+
+## Main pipeline
+Steps must be runned in the following order:
+
+- 1. [Compute a baseline](https://vicodelannoy.github.io/BioExtremeEvent/articles/c_calc_baseline.html). *NB* if you want to used a fixed thershold as the limit
+between 'normal' and 'extreme' value, you can skip this step and go to the step 2.
+
+- 2. [Identify extreme VALUE in the time serie](https://vicodelannoy.github.io/BioExtremeEvent/articles/d_id_extreme_day.html). This is a mendatory step.
+
+- 3. [Identify extreme EVENT in the time serie](https://vicodelannoy.github.io/BioExtremeEvent/articles/e_id_extreme_event.html). This is to apply a minimum duration criteria. It is a
+mendatory step, if you want to keep all single days, used n=1.
+
+- 3. bis [Check how an extreme event definition impacts the number of day of extreme event detected.](https://vicodelannoy.github.io/BioExtremeEvent/articles/f_calc_corrections.html). This is an otpionnal step usefull in the exploratory phase of a project.
+
+- 4. [Decribe extreme events through time](https://vicodelannoy.github.io/BioExtremeEvent/articles/g_calc_metrics_point.html).
+
+- 5. [Decribe the spatial features of exterme events](https://vicodelannoy.github.io/BioExtremeEvent/articles/h_calc_metrics_morpho.html).
+
+- 6. [Decribe how to escape from extreme events](https://vicodelannoy.github.io/BioExtremeEvent/articles/j_calc_metrics_escape.html).
+
+- 7. [Merge different output in one dataset](https://vicodelannoy.github.io/BioExtremeEvent/articles/k_data_merge.html). This is relevant if you have run at least two of the steps 4,5 and 6.

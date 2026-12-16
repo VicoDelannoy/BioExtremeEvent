@@ -1,8 +1,17 @@
+# VERSION 1.0.0
+
+## Updated on the 16th of december 2026
+
+## Modification:
+We have edited the vignettes to includ more informations and corrected citation.
+
+<br>
+
 # VERSION 0.1.0
 
 ## Updated the 1st of July 2026
 
-## Modification :
+## Modification:
 
 We have added a distance metric, called ‘distance_bio’, which takes into account the need to bypass ‘obstacle’ pixels (NA). 
 

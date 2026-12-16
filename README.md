@@ -1,7 +1,8 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-BioExtremeEvent <img src="BioExtremeEvent.png" align="right" style="float:right; height:120px;"/>
+BioExtremeEvent
+<img src="BioExtremeEvent.png" align="right" style="float:right; height:120px;"/>
 
 <!-- badges: start -->
 
@@ -26,15 +27,15 @@ Check](https://github.com/VicoDelannoy/BioExtremeEvent/actions/workflows/R-CMD-c
 
 ## Overview
 
-The R package `BioExtremeEvent` identifies and characterises an extreme event in  
-time and space for a given GPS point (e.g. a sampling site) or for every pixel 
-in an area.
-
+The R package `BioExtremeEvent` identifies and characterises an extreme
+event in\
+time and space for a given GPS point (e.g. a sampling site) or for every
+pixel in a given area.
 
 ## Installation
 
 You can install the development version from
-[GitHub](https://github.com/) with:
+[GitHub](https://github.com/VicoDelannoy/BioExtremeEvent) with:
 
 ``` r
 ## Install < remotes > package (if not already installed) ----
@@ -56,31 +57,31 @@ library("BioExtremeEvent")
 
 For an overview of the main features of `BioExtremeEvent`, please read
 the [Get
-started](https://VicoDelannoy.github.io/BioExtremeEvent/articles/BioExtremeEvent.html)
+started](https://VicoMarbec.github.io/BioExtremeEvent/articles/BioExtremeEvent.html)
 vignette.
 
 ## Long-form documentations
 
-`BioExtremeEvent` provides 10 vignettes to
-learn more about the package:
+`BioExtremeEvent` provides 11 vignettes to learn more about the package:
 
 - the [Get
-  started](https://VicoDelannoy.github.io/BioExtremeEvent/articles/BioExtremeEvent.html)
+  started](https://VicoMarbec.github.io/BioExtremeEvent/articles/BioExtremeEvent.html)
   vignette describes the core features of the package
-
 
 ## Citation
 
 Please cite `BioExtremeEvent` as:
 
-> Delannoy Victoria, Cabrol Nicolas, Fièvre Céleste, Casajus Nicolas, Villéger Sébastien*, Loiseau Nicolas* (r format(Sys.Date(), "%Y")) ioExtremeEvent: An R package to characterise extreme event. R package version 0.0.900. https://github.com/VicoDelannoy/BioExtremeEvent/
-
+> Delannoy Victoria, Cabrol Nicolas, Casajus Nicolas, Fièvre Céleste,
+> Loiseau Nicolas & Villéger Sébastien, (2026) BioExtremeEvent: An R
+> package to **characterise extreme event**. R package version 0.2.0.
+> <https://github.com/VicoMarbec/BioExtremeEvent/>
 
 ## Contributing
 
 All types of contributions are encouraged and valued. For more
 information, check out our [Contributor
-Guidelines](https://github.com/VicoDelannoy/BioExtremeEvent/blob/main/CONTRIBUTING.md).
+Guidelines](https://github.com/VicoMarbec/BioExtremeEvent/blob/main/CONTRIBUTING.md).
 
 Please note that the `BioExtremeEvent` project is released with a
 [Contributor Code of
@@ -89,13 +90,14 @@ By contributing to this project, you agree to abide by its terms.
 
 ## Acknowledgments
 
-
+We thank all the persons that contributed to improve this package
+through their feedback.
 
 ## References
 
-The dataset used in the example comes from :
-Embury, O., Merchant, C.J., Good, S.A., Rayner, N.A., Høyer, J.L., Atkinson, C.,
-Block, T., Alerskans, E., Pearson, K.J., Worsfold, M., McCarroll, N.,
-Donlon, C., (2024). Satellite-based time-series of sea-surface temperature since
-1980 for climate applications. Sci Data 11, 326. 
-doi: https://doi.org/10.1038/s41597-024-03147-w
+The dataset used in the exemple comes from : Embury, O., Merchant, C.J.,
+Good, S.A., Rayner, N.A., Høyer, J.L., Atkinson, C., Block, T.,
+Alerskans, E., Pearson, K.J., Worsfold, M., McCarroll, N., Donlon, C.,
+(2024). Satellite-based time-series of sea-surface temperature since
+1980 for climate applications. Sci Data 11, 326. doi:
+<https://doi.org/10.1038/s41597-024-03147-w>

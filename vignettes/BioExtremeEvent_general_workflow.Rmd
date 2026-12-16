@@ -1,5 +1,5 @@
 ---
-title: "0.0 BioExtremeEvent: General Workflow"
+title: "0.1 BioExtremeEvent: General Workflow"
 author: "Victoria Delannoy, Nicolas Cabrol, Nicolas Casajus, Célèste Fièvre, Sébastien Villéger, Nicolas Loiseau"
 date: "`r Sys.Date()`"
 output: rmarkdown::html_vignette
@@ -54,6 +54,6 @@ flowchart below, step by step.
 
 <br />
 
-```{r, echo = FALSE, out.width = "600px", out.height = "1200px", fig.cap = "Basic framework of the BioExtremeEvent package", fig.align = 'center'}
+```{r, echo = FALSE, fig.width = 60, fig.height = 70, fig.cap = "Framework of the BioExtremeEvent package", fig.align = 'center'}
 knitr::include_graphics("pipeline_BEE.png")
 ```

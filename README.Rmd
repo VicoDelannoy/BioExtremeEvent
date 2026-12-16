@@ -33,7 +33,7 @@ in a given area.
 
 ## Installation
 
-You can install the development version from [GitHub](https://github.com/) with:
+You can install the development version from [GitHub](https://github.com/VicoDelannoy/BioExtremeEvent) with:
 
 ```{r eval=FALSE}
 ## Install < remotes > package (if not already installed) ----
@@ -57,19 +57,19 @@ For an overview of the main features of `BioExtremeEvent`, please read the [Get 
 
 ## Long-form documentations
 
-`BioExtremeEvent` provides **{{ NUMBER OF VIGNETTES }}** vignettes to learn more about the package:
+`BioExtremeEvent` provides 11 vignettes to learn more about the package:
 
 -   the [Get started](https://VicoMarbec.github.io/BioExtremeEvent/articles/BioExtremeEvent.html) vignette describes the core features of the package
--   **{{ LIST ADDITIONAL VIGNETTES }}**
+
 
 ## Citation
 
 Please cite `BioExtremeEvent` as:
 
 > Delannoy Victoria, Cabrol Nicolas, Casajus Nicolas, Fièvre Céleste, 
-Loiseau Nicolas\*, Villéger Sébastien\*,  (`r format(Sys.Date(), "%Y")`) 
+Loiseau Nicolas & Villéger Sébastien,  (`r format(Sys.Date(), "%Y")`) 
 BioExtremeEvent: An R package to **characterise extreme event**. R package 
-version 0.0.900. <https://github.com/VicoMarbec/BioExtremeEvent/>
+version 1.0.0 <https://github.com/VicoMarbec/BioExtremeEvent/>
 
 ## Contributing
 
@@ -78,8 +78,7 @@ All types of contributions are encouraged and valued. For more information, chec
 Please note that the `BioExtremeEvent` project is released with a [Contributor Code of Conduct](https://contributor-covenant.org/version/2/1/CODE_OF_CONDUCT.html). By contributing to this project, you agree to abide by its terms.
 
 ## Acknowledgments
-
-**{{ OPTIONAL SECTION }}**
+We thank all the persons that contributed to improve this package through their feedback.
 
 ## References
 

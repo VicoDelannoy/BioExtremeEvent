@@ -1,10 +1,10 @@
-citHeader("To cite BioExtremeEvent in publications use:")
+citHeader("To cite BioExtremeEvent in publications please use:")
 
 bibentry(
   bibtype = "Manual",
   title   = "BioExtremeEvent: {An} {R} package to characterise extreme event.",
-  author  = c(person("Delannoy Victoria, Sébastien Villéger, Nicolas Casajus, Nicolas Cabrol, Céleste Fièvre, Nicolas Loiseau")),
+  author  = c(person("Delannoy Victoria, Nicolas Cabrol, Nicolas Casajus, Céleste Fièvre, Sébastien Villéger & Nicolas Loiseau")),
   year    = "2026",
-  note    = "R package version 0.0.900",
+  note    = "R package version 1.0.0",
   url     = "https://github.com/VicoDelannoy/BioExtremeEvent"
 )
