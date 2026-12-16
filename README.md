@@ -1,9 +1,9 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-*BioExtremeEvent*
+**BioExtremeEvent**
 
-<img src="https://raw.githubusercontent.com/VicoDelannoy/BioExtremeEvent/blob/main/BioExtremeEvent.png"
+<img src="./BioExtremeEvent.png"
      align="right"
      width="120"
      alt="BioExtremeEvent">
