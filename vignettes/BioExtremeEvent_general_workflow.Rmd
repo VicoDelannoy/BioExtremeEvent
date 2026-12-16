@@ -27,18 +27,18 @@ of Lion between 1982 and 2025.
 <br />
 
 The `BioExtremeEvent` can work on any spatraster as long as they match the 
-following criteria : 
- - The dataset is a spatraster, e.g. grid data representing the value of one 
- parameter through space, with one grid/layer per day.
- - There is only one parameter per spatraster (e.g. temperature or humidity or
+following criteria :  
+  - The dataset is a spatraster, e.g. grid data representing the value of one 
+ parameter through space, with one grid/layer per day. 
+  - There is only one parameter per spatraster (e.g. temperature or humidity or
  contaminants concentration or number of tourist visitor). It can be anything
  that can be decribe as a quantitative and non categorial value through time.
  If you wish to study sevral parameters, you can run analysis independtly and 
  merge datasets after steps 4,5,6 or 7 depending on the metrics you are 
- intrested in.
- - There must be no missing date/layer within the time period. 
+ intrested in. 
+ - There must be no missing date/layer within the time period.  
  - The spatraster may contain only on pixel if you are only intresed in extreme
- event through time and/or don't have data through space.
+ event through time and/or don't have data through space. 
  - If you don't have a time serie long enough to compute a baseline based on
  historical data, you can i) use an absolute thershold (a fixed value that
  define the limit between a normal value and an extreme value) ii) or you can
