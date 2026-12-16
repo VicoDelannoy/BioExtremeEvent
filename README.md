@@ -3,7 +3,10 @@
 
 *BioExtremeEvent*
 
-<img src="./BioExtremeEvent.png" align="right" width="120" alt="BioExtremeEvent">
+<img src="./BioExtremeEvent.png"
+     align="right"
+     width="120"
+     alt="BioExtremeEvent">
 
 <!-- badges: start -->
 
